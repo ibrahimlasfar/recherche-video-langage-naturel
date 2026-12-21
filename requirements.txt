@@ -1,0 +1,12 @@
+torch>=2.2
+open_clip_torch>=2.24
+faiss-cpu>=1.8
+opencv-python>=4.9
+numpy
+transformers>=4.40
+sentencepiece
+sacremoses
+streamlit>=1.40
+pandas
+ultralytics>=8.3
+lap

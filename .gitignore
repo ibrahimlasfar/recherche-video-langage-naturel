@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Données et fichiers générés
+data/
+videos/
+index/
+extraits/
+*.npz
+
+# Poids de modèles
+*.pt
+*.pth
+
+# Secrets et configuration locale
+.env
+.streamlit/secrets.toml

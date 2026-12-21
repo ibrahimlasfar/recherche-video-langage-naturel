@@ -1,0 +1,35 @@
+{
+  "model": "ViT-B-32 / laion2b_s34b_b79k",
+  "n_videos": 1000,
+  "device": "cpu",
+  "keyframes_per_video": {
+    "mean": 13.544,
+    "min": 8,
+    "max": 39
+  },
+  "mean": {
+    "R@1": 33.800000000000004,
+    "R@5": 57.3,
+    "R@10": 68.30000000000001,
+    "MdR": 3.0,
+    "MnR": 31.725
+  },
+  "max": {
+    "R@1": 32.9,
+    "R@5": 57.3,
+    "R@10": 66.10000000000001,
+    "MdR": 4.0,
+    "MnR": 33.212
+  },
+  "timing": {
+    "extract_s_per_video": 0.027079102516174316,
+    "encode_s_per_video": 0.3644241394996643,
+    "text_encode_ms_per_query": 36.049503564834595,
+    "faiss_search_ms_per_query": 0.036707162857055664
+  },
+  "params": {
+    "sample_fps": 2.0,
+    "threshold": 0.35,
+    "max_gap": 1.0
+  }
+}

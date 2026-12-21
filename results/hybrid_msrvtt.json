@@ -1,0 +1,75 @@
+{
+  "captioner": "BLIP base",
+  "sentence_encoder": "all-MiniLM-L6-v2",
+  "caption_s_per_video": 0.5669487018585205,
+  "examples": {
+    "video7020": "a person is making a green hat",
+    "video7021": "a baseball player is throwing a ball at a ball",
+    "video7024": "a little pony in a bathtub with a pink bow on its head",
+    "video7025": "a group of people are sitting on the beach",
+    "video7026": "a close up of a speedometer on a car",
+    "video7027": "a flat screen tv",
+    "video7028": "a man in a green shirt is looking at a red box",
+    "video7029": "a cartoon character is on the screen",
+    "video7034": "a man in a room with a wall full of comic books",
+    "video7035": "a laptop computer sitting on top of a desk"
+  },
+  "beta": {
+    "0.0": {
+      "R@1": 33.800000000000004,
+      "R@5": 57.3,
+      "R@10": 68.30000000000001,
+      "MdR": 3.0,
+      "MnR": 31.725
+    },
+    "0.1": {
+      "R@1": 33.900000000000006,
+      "R@5": 58.199999999999996,
+      "R@10": 69.1,
+      "MdR": 4.0,
+      "MnR": 29.895
+    },
+    "0.2": {
+      "R@1": 32.5,
+      "R@5": 55.900000000000006,
+      "R@10": 68.4,
+      "MdR": 4.0,
+      "MnR": 29.453
+    },
+    "0.3": {
+      "R@1": 28.799999999999997,
+      "R@5": 53.400000000000006,
+      "R@10": 65.5,
+      "MdR": 4.0,
+      "MnR": 30.789
+    },
+    "0.4": {
+      "R@1": 25.1,
+      "R@5": 48.699999999999996,
+      "R@10": 62.0,
+      "MdR": 6.0,
+      "MnR": 34.149
+    },
+    "0.5": {
+      "R@1": 22.7,
+      "R@5": 44.1,
+      "R@10": 56.3,
+      "MdR": 7.0,
+      "MnR": 40.477
+    },
+    "0.7": {
+      "R@1": 17.4,
+      "R@5": 35.0,
+      "R@10": 44.9,
+      "MdR": 14.0,
+      "MnR": 66.77
+    },
+    "1.0": {
+      "R@1": 10.9,
+      "R@5": 23.400000000000002,
+      "R@10": 30.8,
+      "MdR": 39.5,
+      "MnR": 146.052
+    }
+  }
+}

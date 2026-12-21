@@ -1,0 +1,38 @@
+{
+  "model": "xlm-roberta-base-ViT-B-32 / laion5b_s13b_b90k",
+  "n_videos": 1000,
+  "device": "cpu",
+  "keyframes_per_video": {
+    "mean": 13.544,
+    "min": 8,
+    "max": 39
+  },
+  "mean": {
+    "R@1": 29.9,
+    "R@5": 52.0,
+    "R@10": 62.1,
+    "MdR": 5.0,
+    "MnR": 41.593
+  },
+  "max": {
+    "R@1": 27.1,
+    "R@5": 51.6,
+    "R@10": 61.0,
+    "MdR": 5.0,
+    "MnR": 44.958
+  },
+  "timing": {
+    "extract_s_per_video": null,
+    "encode_s_per_video": null,
+    "text_encode_ms_per_query": 89.25224804878235,
+    "faiss_search_ms_per_query": 0.06880402565002441
+  },
+  "queries": "results/queries_fr.json",
+  "translate": null,
+  "params": {
+    "uniform": false,
+    "sample_fps": 2.0,
+    "threshold": 0.35,
+    "max_gap": 1.0
+  }
+}
